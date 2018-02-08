@@ -22,7 +22,7 @@ If you'd like to install a new package, from the application root directory run:
 
 `yarn add my-awesome-new-package`, or if it's a development specific dependency, run:
 
-`yarn add -dev my-awesome-new-package`
+`yarn add --dev my-awesome-new-package`
 
 ### Build Tools
 ##### Webpack
