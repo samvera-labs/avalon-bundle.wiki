@@ -33,6 +33,14 @@ https://github.com/rails/webpacker
 Configuration files/folders for webpack in the Rails 5.1 / webpacker environment are located in:
 `config/webpack`
 
+##### Debugging
+It appears `webpacker`'s default configuration displays original source files in the browser's dev tools panel. 
+ In Chrome: DevTools > Sources > Network, the location is:
+
+`top / webpack:// / app/javascript / src`
+
+Here you'll see the application's pre-transpiled ES6 JavaScript, and you can put breakpoints in for debugging or inspection.
+
 ### Code Quality Tools
 #### ESLint
 
