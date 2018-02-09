@@ -30,18 +30,32 @@ Webpack is made available to the Rails 5.1 environment through the `webpacker` p
 ##### Webpacker
 https://github.com/rails/webpacker
 
-Configuration files/folders for webpack in the Rails 5.1 / webpacker environment are located in:
-`config/webpack`
+Custom configuration files/folders for our `webpacker` integration are located in:
+`config/webpack`.
 
-##### Debugging
-It appears `webpacker`'s default configuration displays original source files in the browser's dev tools panel. 
+If there are errors/warnings in the webpack build, they'll appear in your rails server terminal window.
+
+##### Browser Debugging
+For browser debugging, setting breakpoints, etc, `webpacker`'s default configuration displays original source `.es6` files in the browser's dev tools panel. 
  In Chrome: DevTools > Sources > Network, the location is:
 
 `top / webpack:// / app/javascript / src`
 
-Here you'll see the application's pre-transpiled ES6 JavaScript, and you can put breakpoints in for debugging or inspection.
-
 ### Code Quality Tools
-#### ESLint
+`avalon-bundle`'s configuration uses both [ESLint](https://eslint.org/) and [Prettier](https://prettier.io/) to ensure code quality and consistent formatting before committing code.  Prettier formats JavaScript code in `app/javascript` automatically as webpack compiles, then passes the 'prettified' code to ESLint for further linting.
 
+Our `webpacker` configuration automatically formats and checks front-end code every time `webpacker` compiles, however if you'd like to run Prettier or ESLint CLI in your terminal window separately, you can do so through the following `yarn` commands we've created. (Note: the command package names are purposely different from the community package names; ie. `lint` instead of `eslint` and `pretty` instead of `prettier`):
+
+`yarn run lint`
+`yarn run pretty`
+
+`yarn` scripts can be added/edited in `/package.json`
+
+#### ESLint
+https://eslint.org/
 #### Prettier
+https://prettier.io
+
+> By far the biggest reason for adopting Prettier is to stop all the on-going debates over styles. It is generally accepted that having a common style guide is valuable for a project and team but getting there is a very painful and unrewarding process. People get very emotional around particular ways of writing code and nobody likes spending time writing and receiving nits.
+
+> So why choose the "Prettier style guide" over any other random style guide? Because Prettier is the only "style guide" that is fully automatic. Even if Prettier does not format all code 100% the way you'd like, it's worth the "sacrifice" given the unique benefits of Prettier, don't you think?
