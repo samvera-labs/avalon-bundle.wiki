@@ -28,7 +28,18 @@ Then drop the pack file in a Rails view .html.erb to execute the JavaScript:
 `<%= javascript_pack_tag 'some-custom-feature-entrance-file' %>`
 
 ### Unit Testing
+Currently we're running with Webpacker's recommended unit testing configuration tools. 
+#### Karma 
+Karma as the testing environment.
+https://karma-runner.github.io
 
+#### Jasmine
+Jasmine as the JavaScript testing framework.
+https://jasmine.github.io/
+
+#### Istanbul
+JavaScript test coverage reporting too.
+https://github.com/istanbuljs
 
 ## Package management
 ### yarn
