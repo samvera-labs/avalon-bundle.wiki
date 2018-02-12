@@ -42,16 +42,19 @@ Our Webpacker configuration will automatically run karma tests as part of webpac
 `yarn run test`
 
 #### Karma 
-Karma as the testing environment.
 https://karma-runner.github.io
 
+Karma as the testing environment.
+
 #### Jasmine
-Jasmine as the JavaScript testing framework.
 https://jasmine.github.io/
 
+Jasmine as the JavaScript testing framework.
+
 #### Istanbul
-JavaScript test coverage reporting too.
 https://github.com/istanbuljs
+
+JavaScript test coverage reporting too.  You can view current application test coverage by opening `/coverage/index.html` in a browser.
 
 ## Package management
 ### yarn
