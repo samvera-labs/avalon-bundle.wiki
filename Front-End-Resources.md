@@ -1,4 +1,32 @@
 This document aims to provide some helpful notes on setup and development environments for the `avalon-bundle` front-end.
+## Package management
+### yarn
+https://yarnpkg.com/en/
+
+`yarn` is used for front-end package management, over `npm`. `yarn` is also the default package manager for `webpacker`.
+
+If you'd like to install a new package, from the application root directory run:
+
+`yarn add my-awesome-new-package`, or if it's a development specific dependency, run:
+
+`yarn add --dev my-awesome-new-package`
+
+## Build Tools
+### Webpack
+https://webpack.js.org/
+Webpack is made available to the Rails 5.1 environment through the `webpacker` package.
+### Webpacker
+https://github.com/rails/webpacker
+
+Custom configuration files/folders for our `webpacker` integration are located in:
+`config/webpack`.
+
+If there are webpack errors/warnings when running the application, they'll appear in your rails server terminal window.  Webpack compilation can also be executed directly via a rails `webpacker` command: 
+
+`bundle exec rails webpacker:compile`
+
+Running `bundle exec rails webpacker` will list all over webpacker's available commands (to install React, Vue, check proper configuration, etc).
+
 ## JavaScript
 ### ES6
 All JS should be written in ES6 format.  Here's a list of [webpacker's default ES6 support](https://github.com/rails/webpacker/blob/master/docs/es6.md).  
@@ -26,6 +54,11 @@ app/javascript/some-custom-feature/modules.js
 Then drop the pack file in a Rails view .html.erb to execute the JavaScript:
 
 `<%= javascript_pack_tag 'some-custom-feature-entrance-file' %>`
+### Browser Debugging
+For browser debugging, setting breakpoints, etc, `webpacker`'s default configuration displays original source `.es6` files in the browser's dev tools panel. 
+ In Chrome: DevTools > Sources > Network, the location is:
+
+`top / webpack:// / app/javascript / src`
 
 ### Unit Testing
 Currently we're running with Webpacker's recommended unit testing configuration tools which are described below.  
@@ -56,35 +89,6 @@ https://github.com/istanbuljs
 
 JavaScript test coverage reporting too.  You can view current application test coverage by opening `/coverage/index.html` in a browser.
 
-## Package management
-### yarn
-https://yarnpkg.com/en/
-
-`yarn` is used for front-end package management, over `npm`. `yarn` is also the default package manager for `webpacker`.
-
-If you'd like to install a new package, from the application root directory run:
-
-`yarn add my-awesome-new-package`, or if it's a development specific dependency, run:
-
-`yarn add --dev my-awesome-new-package`
-
-## Build Tools
-### Webpack
-https://webpack.js.org/
-Webpack is made available to the Rails 5.1 environment through the `webpacker` package.
-### Webpacker
-https://github.com/rails/webpacker
-
-Custom configuration files/folders for our `webpacker` integration are located in:
-`config/webpack`.
-
-If there are errors/warnings in the webpack build, they'll appear in your rails server terminal window.
-
-#### Browser Debugging
-For browser debugging, setting breakpoints, etc, `webpacker`'s default configuration displays original source `.es6` files in the browser's dev tools panel. 
- In Chrome: DevTools > Sources > Network, the location is:
-
-`top / webpack:// / app/javascript / src`
 
 ## Code Quality Tools
 ### ESLint 
