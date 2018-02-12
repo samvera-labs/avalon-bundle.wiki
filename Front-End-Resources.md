@@ -28,7 +28,13 @@ Then drop the pack file in a Rails view .html.erb to execute the JavaScript:
 `<%= javascript_pack_tag 'some-custom-feature-entrance-file' %>`
 
 ### Unit Testing
-Currently we're running with Webpacker's recommended unit testing configuration tools. 
+Currently we're running with Webpacker's recommended unit testing configuration tools, detailed below.  Test files should live in the same directory as the files they're testing. Test files should have the file extension `*.spec.js`.  A sample directory structure, including unit tests, looks like this:
+
+```
+app/javascript/some-custom-feature/example-js-file.js
+app/javascript/some-custom-feature/example-js-file.spec.js
+```
+
 #### Karma 
 Karma as the testing environment.
 https://karma-runner.github.io
