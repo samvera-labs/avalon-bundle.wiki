@@ -61,33 +61,28 @@ For browser debugging, setting breakpoints, etc, `webpacker`'s default configura
 `top / webpack:// / app/javascript / src`
 
 ### Unit Testing
-Currently we're running with Webpacker's recommended unit testing configuration tools which are described below.  
+We're using Jest (https://facebook.github.io/jest/) for unit testing our `app/javascript` webpack files. 
 
-Our testing file/directory structure will place test files in the same directory as the files they're testing for organization. Test files should have the file extension `*.spec.js`.  A sample directory structure, including unit tests, looks like this:
+#### Why Jest?
+* Built-in code coverage reports.
+* Easier configuration than karma/webpack when using Babel/ES6.
+* Powerful mocking library.
+
+All test files should be placed in the same directory as the files they're testing. Test files should have the file extension `*.test.js`.  A sample directory structure including unit tests, looks like this:
 
 ```
 app/javascript/some-custom-feature/example-js-file.js
-app/javascript/some-custom-feature/example-js-file.spec.js
+app/javascript/some-custom-feature/example-js-file.test.js
+app/javascript/some-custom-feature/ImaClass.js
+app/javascript/some-custom-feature/ImaClass.test.js
 ```
 
-Our Webpacker configuration will automatically run karma tests as part of webpack's compilation, but if you'd like to run unit tests separately, we've added a yarn testing script in `package.json`:
+Jest unit tests can/should be ran locally, within the root `/avalon-bundle` directory. There is a yarn `test` script included in `package.json` which can be ran as follows:
 
-`yarn run test`
+`yarn test`
 
-#### Karma 
-https://karma-runner.github.io
-
-Karma as the testing environment.
-
-#### Jasmine
-https://jasmine.github.io/
-
-Jasmine as the JavaScript testing framework.
-
-#### Istanbul
-https://github.com/istanbuljs
-
-JavaScript test coverage reporting too.  You can view current application test coverage by opening `/coverage/index.html` in a browser.
+#### Jest 
+https://facebook.github.io/jest/
 
 
 ## Code Quality Tools
