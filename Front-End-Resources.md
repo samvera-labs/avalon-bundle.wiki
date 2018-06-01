@@ -54,6 +54,13 @@ app/javascript/some-custom-feature/modules.js
 Then drop the pack file in a Rails view .html.erb to execute the JavaScript:
 
 `<%= javascript_pack_tag 'some-custom-feature-entrance-file' %>`
+
+### ReactJS Files
+To organize ReactJS files separately, place any react components in:
+`app/javascript/react`
+
+If React components need external api data, or need to maintain their own state, they should be wrapped by a container component (place in `react/containers`), and render a functional 'dumb' component located in `react/components`.
+
 ### Browser Debugging
 For browser debugging, setting breakpoints, etc, `webpacker`'s default configuration displays original source `.es6` files in the browser's dev tools panel. 
  In Chrome: DevTools > Sources > Network, the location is:
