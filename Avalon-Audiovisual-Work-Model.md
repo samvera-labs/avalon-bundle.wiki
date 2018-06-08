@@ -16,7 +16,7 @@ A time-based media metadata model. Current version pinned to release Avalon 7.02
 - Technical Metadata -
 - Non-matching Hyrax properties - properties that are not yet used in this model.
 
-**[Audiovisual_work 7.02 model]**(./assets/Avalon_Audiovisual_Work_Model_version_7_02.xlsx)
+**[Audiovisual_work 7.02 model]**(/assets/Avalon_Audiovisual_Work_Model_version_7_02.xlsx)
 
 Current [Working Document](https://docs.google.com/spreadsheets/d/1SN3k3GYktr3Nr7oU-M8mSBaOzoYBjeLClG4DcnbUj_s/edit?usp=sharing) in Google Docs
 
