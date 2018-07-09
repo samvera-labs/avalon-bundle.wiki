@@ -29,28 +29,23 @@ export default IIIFMediaPlayerContainer;
 For developing on `react-iiif-media-player`, there are 2 ways of working with the package before bumping the version and pushing to the NPM/Yarn registry.
 
 ### Develop directly on the standalone application locally 
-Clone the repository:
-`git clone https://github.com/avalonmediasystem/react-iiif-media-player`
+Read instructions here for how to clone and run the app locally: (https://github.com/avalonmediasystem/react-iiif-media-player)
 
-`cd react-iiif-media-player`
+Before testing your local changes, remember to create a build of your updated files (located in instructions link above)
 
-`yarn start`
-
-Visit `http://localhost:3000/` in your browser.
-
-The component is initialized from the following location: `demo/src/`
-
-And the React application source files live in: `src/`
+ie. `yarn build`
 
 ### Test your local changes in `avalon-bundle`
-To test your local changes within `avalon-bundle` before pushing to the `react-iiif-media-player` NPM/Yarn repository, do the following:
+To test your local changes to `react-iiif-media-player` within `avalon-bundle`, do the following:
 
 `cd avalon-bundle`
 
+#### Clear out previous package reference
 Remove registry reference to the package:
 
 `yarn remove react-iiif-media-player`
 
+#### Import new, local package
 Import your local version of the package:
 
 `yarn add file:/path/to/local/folder`  
@@ -59,7 +54,13 @@ ex: `yarn add file:/Users/aja0137/Documents/nulib-repositories/avalonmediasystem
 
 To get your file path, `cd` into your local cloned repo for `react-iiif-media-player` and run `pwd`.  Copy your path.
 
-Test your changes, and keep in mind any new updates made to your local version of `react-iiif-media-player` will need to be re-imported.  Changes are not automatically included.  Yarn moves the files into `avalon-bundle` on each import.
+_Note:_
+Test your changes, and keep in mind any new updates made to local `react-iiif-media-player` files will need to be re-imported.  Changes are not automatically included.  Yarn moves the files into `avalon-bundle`'s `node_modules` directory on each `yarn add ...`.
 
-[ Instructions here ]
+#### General process
+1. Work on files in the demo app for `react-iiif-media-player` locally.
+2. Build the package.
+3. Remove the previous package contents of `react-iiif-media-player` from `avalon-bundle`.
+4. (Optional) Clean yarn's cache.  `yarn cache clean`
+5. Add new local package contents: `yarn add file:/path/to/local/folder` 
 
