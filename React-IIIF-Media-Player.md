@@ -7,7 +7,7 @@ The package exports a React component, which we can place within React code in o
 #### Add the package from NPM/Yarn registery
 `yarn add react-iiif-media-player`
 
-#### General Usage
+### General Usage
 
 Within `avalon-bundle`, import the packaged component in a React script:
 `app/javascript/react/containers/IIIFMediaPlayerContainer.js`
@@ -64,3 +64,10 @@ Test your changes, and keep in mind any new updates made to local `react-iiif-me
 4. (Optional) Clean yarn's cache.  `yarn cache clean`
 5. Add new local package contents: `yarn add file:/path/to/local/folder` 
 
+### Push your changes upstream
+When satisfied with your local fix to `react-iiif-media-player`, submit a PR at: 
+
+https://github.com/avalonmediasystem/react-iiif-media-player
+
+### Update NPM/Yarn registry
+_TO DO:_  How do we want to pull in the package?  Via a GitHub branch?  How do we keep in sync with the NPM/Yarn registry?
