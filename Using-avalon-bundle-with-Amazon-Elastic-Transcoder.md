@@ -1,7 +1,7 @@
 # Prerequisites
-- [`active_encode` requirements](https://github.com/samvera-labs/active_encode#aws-elastictranscoder)
-- Have AWS credentials setup
-- Have `aws-sdk` gem installed
+- `active_encode` [requirements](https://github.com/samvera-labs/active_encode#aws-elastictranscoder)
+- Have [AWS credentials](https://docs.aws.amazon.com/sdk-for-java/v1/developer-guide/setup-credentials.html) setup 
+- Have `aws-sdk` gem installed: `bundle install --with aws`
 
 # Configuration
 In `config/hyrax.rb`:
