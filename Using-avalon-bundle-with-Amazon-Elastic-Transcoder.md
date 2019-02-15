@@ -1,7 +1,7 @@
 # Prerequisites
 - Have [AWS credentials](https://docs.aws.amazon.com/sdk-for-java/v1/developer-guide/setup-credentials.html) setup 
 - Have `aws-sdk` gem installed: `bundle install --with aws`
-- `active_encode` [requirements](https://github.com/samvera-labs/active_encode#aws-elastictranscoder)
+- Create `active_encode` [required resources](https://github.com/samvera-labs/active_encode#aws-elastictranscoder)
 - Create CloudFront Web endpoint
 - Make derivatives bucket readable by CloudFront
 - Set [CORS](https://medium.com/@dmitter/amazon-cloudfront-and-cors-57dd43cdfd30) on bucket
